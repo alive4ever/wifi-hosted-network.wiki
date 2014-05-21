@@ -1,0 +1,45 @@
+#Welcome to the wifi-hosted-network wiki!
+
+##System requirement
+###Software
+* Windows 7: Home Premium, Pro, Ultimate, Enterprise
+* Windows 8: Basic and Pro
+* Windows Server 2008 *not tested*
+* Windows Server 2012 *not tested*
+###Hardware
+* A wireless card supporting hosted network mode.
+
+##How to use.
+Simply run as administrator and you are ready to go.
+Follow the on screen instruction to perform hosted network related tasks.
+
+##Troubleshooting
+1. Message `Failure: Current permission inadequate`
+
+   Solution: Verify your account has admin rights. Then rerun the script as admin, by right-clicking the script and choosing `Run as administrator`.
+
+2. The hosted network cannot be started.
+
+   Solution: Open an admin cmd window. Type the following command
+   `netsh wlan show drivers`
+   Scroll down and find the string
+   `Hosted network supported : Yes`
+
+   If it says yes, you need to ensure the device is enabled. Ensure the wireless hardware switch button is on. Also check if the wireless interface is disabled on device manager.
+
+   Additional steps
+   For Windows 7 users: check Windows Mobility Center. If Wireless is turned off shown, click turn on to enable wireless.
+   For Windows 8 users: switch airplane mode off.
+
+   If it says no, you need to update your wireless network driver. Check your vendor website to find if a newer driver exist. If it doesn't exist, unfortunately you need to replace your wireless network adapter.
+
+3. I cannot get my device connected via wifi online
+
+   Solution: Enable internet connection sharing on the internet-faced network adapter.
+   [Read more here](http://windows.microsoft.com/en-us/windows/using-internet-connection-sharing)
+
+##Bug Reporting
+If you find bugs in my scripts, please report it to me.
+Send an email related to bug and optionally a fix for it to `alivema4ever (at) gmail (dot) com`
+
+**I hope you enjoy using the script as much as I enjoy writing it.**
