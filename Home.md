@@ -1,11 +1,13 @@
 #Welcome to the wifi-hosted-network wiki!
 
 ##System requirement
+
 ###Software
 * Windows 7: Home Premium, Pro, Ultimate, Enterprise
 * Windows 8: Basic and Pro
 * Windows Server 2008 *not tested*
 * Windows Server 2012 *not tested*
+
 ###Hardware
 * A wireless card supporting hosted network mode.
 
