@@ -1,21 +1,30 @@
-#Welcome to the wifi-hosted-network wiki!
+Welcome to the wifi-hosted-network wiki!
+=======================================
 
-##System requirement
+-----------------
+System requirement
+------------------
 
-###Software
+Software
+--------
 * Windows 7: Home Premium, Pro, Ultimate, Enterprise
 * Windows 8: Basic and Pro
 * Windows Server 2008 *not tested*
 * Windows Server 2012 *not tested*
 
-###Hardware
+Hardware
+--------
 * A wireless card supporting hosted network mode.
 
-##How to use.
+-----------
+How to use.
+-----------
 Simply run as administrator and you are ready to go.
 Follow the on screen instruction to perform hosted network related tasks.
 
-##Troubleshooting
+---------------
+Troubleshooting
+---------------
 1. Message `Failure: Current permission inadequate`
 
    Solution: Verify your account has admin rights. Then rerun the script as admin, by right-clicking the script and choosing `Run as administrator`.
@@ -40,7 +49,10 @@ Follow the on screen instruction to perform hosted network related tasks.
    Solution: Enable internet connection sharing on the internet-faced network adapter.
    [Read more here](http://windows.microsoft.com/en-us/windows/using-internet-connection-sharing)
 
-##Bug Reporting
+-------------
+Bug Reporting
+-------------
+
 If you find bugs in my scripts, please report it to me.
 Send an email related to bug and optionally a fix for it to `alivema4ever (at) gmail (dot) com`
 
