@@ -1,3 +1,5 @@
+# vim:syntax=markdown
+
 Welcome to the wifi-hosted-network wiki!
 =======================================
 
@@ -55,5 +57,10 @@ Bug Reporting
 
 If you find bugs in my scripts, please report it to me.
 Send an email related to bug and optionally a fix for it to `alivema4ever (at) gmail (dot) com`
+
+--------
+License
+--------
+MIT. See [LICENSE](./LICENSE)
 
 **I hope you enjoy using the script as much as I enjoy writing it.**
