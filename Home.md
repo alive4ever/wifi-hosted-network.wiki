@@ -1,7 +1,5 @@
-# vim:syntax=markdown
-
-Welcome to the wifi-hosted-network wiki!
-=======================================
+Windows virtual wireless access point
+=====================================
 
 -----------------
 System requirement
