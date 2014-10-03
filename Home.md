@@ -61,6 +61,6 @@ Send an email related to bug and optionally a fix for it to `alivema4ever (at) g
 --------
 License
 --------
-MIT. See [LICENSE](./LICENSE.md)
+MIT. See [LICENSE](./LICENSE)
 
 **I hope you enjoy using the script as much as I enjoy writing it.**
