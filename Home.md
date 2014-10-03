@@ -1,3 +1,5 @@
+# vim:syntax=markdown
+
 Welcome to the wifi-hosted-network wiki!
 =======================================
 
