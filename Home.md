@@ -32,10 +32,13 @@ Troubleshooting
 2. The hosted network cannot be started.
 
    Solution: Open an admin cmd window. Type the following command
-   `netsh wlan show drivers`
+```shell
+netsh wlan show drivers
+```
    Scroll down and find the string
-   `Hosted network supported : Yes`
-
+```
+Hosted network supported : Yes
+```
    If it says yes, you need to ensure the device is enabled. Ensure the wireless hardware switch button is on. Also check if the wireless interface is disabled on device manager.
 
    Additional steps
