@@ -57,8 +57,9 @@ Troubleshooting
 Bug Reporting
 -------------
 
-If you find bugs in my scripts, please report it to me.
-Send an email related to bug and optionally a fix for it to `alivema4ever (at) gmail (dot) com`
+If you find bugs in my scripts, please report it to me by creating new issue at this project bug tracker. It's preferred to include a patch or merge request with the bug report.
+
+Let's get along by building software together.
 
 --------
 License
