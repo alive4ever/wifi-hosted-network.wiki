@@ -32,6 +32,7 @@ Troubleshooting
 2. The hosted network cannot be started.
 
    Solution: Open an admin cmd window. Type the following command
+
    ```shell
    netsh wlan show drivers
    ```
@@ -41,7 +42,7 @@ Troubleshooting
    ```
    If it says yes, you need to ensure the device is enabled. Ensure the wireless hardware switch button is on. Also check if the wireless interface is disabled on device manager.
 
-   * Additional steps
+   * Additional steps to ensure that the wireless device is enabled.
     * For Windows 7 users: check Windows Mobility Center. If Wireless is turned off shown, click turn on to enable wireless.
     * For Windows 8 users: switch airplane mode off.
 
