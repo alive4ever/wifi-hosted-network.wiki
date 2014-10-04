@@ -32,15 +32,18 @@ Troubleshooting
 2. The hosted network cannot be started.
 
    Solution: Open an admin cmd window. Type the following command
-   `netsh wlan show drivers`
+   ```shell
+   netsh wlan show drivers
+   ```
    Scroll down and find the string
-   `Hosted network supported : Yes`
-
+   ```
+   Hosted network supported : Yes
+   ```
    If it says yes, you need to ensure the device is enabled. Ensure the wireless hardware switch button is on. Also check if the wireless interface is disabled on device manager.
 
-   Additional steps
-   For Windows 7 users: check Windows Mobility Center. If Wireless is turned off shown, click turn on to enable wireless.
-   For Windows 8 users: switch airplane mode off.
+   * Additional steps
+    * For Windows 7 users: check Windows Mobility Center. If Wireless is turned off shown, click turn on to enable wireless.
+    * For Windows 8 users: switch airplane mode off.
 
    If it says no, you need to update your wireless network driver. Check your vendor website to find if a newer driver exist. If it doesn't exist, unfortunately you need to replace your wireless network adapter.
 
