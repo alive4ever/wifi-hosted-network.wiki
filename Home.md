@@ -9,8 +9,11 @@ Software
 --------
 * Windows 7: Home Premium, Pro, Ultimate, Enterprise
 * Windows 8: Basic and Pro
+* Windows 8.1
 * Windows Server 2008 *not tested*
+* Windows Server 2008 R2 *not tested*
 * Windows Server 2012 *not tested*
+* Windows Server 2012 R2 *not tested*
 
 Hardware
 --------
