@@ -14,6 +14,8 @@ Software
 * Windows Server 2008 R2 *not tested*
 * Windows Server 2012 *not tested*
 * Windows Server 2012 R2 *not tested*
+* Windows 10: Home and Pro
+* Windows Server 2016 *not tested*
 
 Hardware
 --------
@@ -22,7 +24,18 @@ Hardware
 -----------
 How to use.
 -----------
-Simply run as administrator and you are ready to go.
+Simply run the batch file as administrator and you are ready to go. The 
+available files are as follows.
+
+1. ``hostednetwork with uac.cmd`` can be run directly and will invoke UAC as
+needed. ``Run as Administrator`` is recommended for faster execution.
+
+2. ``hostednetwork.cmd`` can be run directly by right-clicking the script and 
+choosing ``Run as Administrator`` or launched from cmd with Administrator 
+privilege
+
+3. Other files are for my testing purpose. These files will be removed later.
+
 Follow the on screen instruction to perform hosted network related tasks.
 
 ---------------
