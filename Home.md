@@ -67,7 +67,7 @@ Troubleshooting
 3. I cannot get my device connected via wifi online
 
    Solution: Enable internet connection sharing on the internet-faced network adapter.
-   [Read more here]("https://technet.microsoft.com/en-us/library/cc748895(v=ws.10).aspx")
+   [Read more here](https://technet.microsoft.com/en-us/library/cc748895(v=ws.10).aspx)
 
 -------------
 Bug Reporting
